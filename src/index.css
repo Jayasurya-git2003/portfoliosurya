@@ -1,0 +1,38 @@
+/* Tailwind v4 Setup */
+@import "tailwindcss";
+
+/* Custom Theme Setup for v4 */
+@theme {
+  --color-primary: #0a192f;   /* Dark Blue Background */
+  --color-secondary: #64ffda; /* Neon Green/Cyan Accent */
+  --color-light: #ccd6f6;     /* Light Text */
+  --color-glass: rgba(255, 255, 255, 0.05);
+  --font-sans: 'Inter', sans-serif;
+}
+
+/* Global Styles */
+body {
+  background-color: var(--color-primary);
+  color: var(--color-light);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar (Right side bar) */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-primary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-secondary);
+  border-radius: 5px;
+}
+
+/* Gradient Text Effect */
+.text-gradient {
+  background: linear-gradient(to right, var(--color-secondary), var(--color-light));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
